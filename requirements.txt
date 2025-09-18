@@ -1,0 +1,10 @@
+tensorflow>=2.12
+numpy
+pandas
+scikit-learn
+opencv-python
+Pillow
+matplotlib
+tqdm
+streamlit
+kaggle          # optional (if you use Kaggle CLI to download datasets)
